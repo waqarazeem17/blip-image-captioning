@@ -1,0 +1,15 @@
+torch
+transformers
+peft
+accelerate
+huggingface-hub
+datasets
+evaluate
+nltk
+rouge-score
+gradio
+opencv-python
+Pillow
+matplotlib
+tqdm
+jupyter
